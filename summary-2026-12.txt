@@ -1,0 +1,45 @@
+REGISTRY entries (versions) 349,616; names 91,340; no meta 0
+status of latest Counter({'active': 90004, 'deprecated': 1336})
+active 90004
+first published by month [('2025-09', 436), ('2025-10', 277), ('2025-11', 163), ('2025-12', 257), ('2026-01', 362), ('2026-02', 1015), ('2026-03', 1837), ('2026-04', 2455), ('2026-05', 2814), ('2026-06', 3683), ('2026-07', 4904), ('2026-08', 6358), ('2026-09', 11636), ('2026-10', 15916), ('2026-11', 25089), ('2026-12', 12802)]
+only one version 51,205 (56.9%) median versions 1
+latest version older than 30d 51,419 (57.1%)
+latest version older than 90d 21,515 (23.9%)
+latest version older than 180d 7,484 (8.3%)
+first published >90d ago 30164 of those never updated 15,025 (49.8%)
+publishers (namespaces) 55425 with one server 50,489 (91.1%)
+top publishers (names left out) [4383, 2366, 2223, 2050, 1120, 1014, 869, 492, 375, 213, 211, 210, 200, 177, 177]
+top 10 publishers hold 15,105 (16.8%)
+top 100 publishers hold 21,501 (23.9%)
+github namespaces 46,461 (51.6%) publishers 21,612 (39.0%)
+kind {'remote only': '57,731 (64.1%)', 'package only': '25,658 (28.5%)', 'both': '6,069 (6.7%)', 'neither': '546 (0.6%)'}
+kind without top 100 publishers 68503 {'remote only': '46,501 (67.9%)', 'package only': '18,205 (26.6%)', 'both': '3,436 (5.0%)', 'neither': '361 (0.5%)'}
+kind per publisher (any) {'remote only': '39,191 (70.7%)', 'package only': '13,733 (24.8%)', 'both': '3,087 (5.6%)', 'neither': '297 (0.5%)'}
+packages 34935 [('npm', 22399), ('pypi', 6294), ('mcpb', 3075), ('oci', 2750), ('nuget', 209), ('cargo', 208)]
+transports pkg [('stdio', 34219), ('streamable-http', 685), ('sse', 31)]
+transports remote [('streamable-http', 64657), ('sse', 1178)]
+remote hosts 37770 [('workers.dev', 4819), ('pipeworx.io', 2223), ('apify.com', 2147), ('usefulapi.io', 2050), ('mcp.ai', 1122), ('cotlet.dev', 984), ('co.uk', 611), ('vercel.app', 565), ('apify.actor', 510), ('onrender.com', 431), ('railway.app', 373), ('m2mcent.com', 277), ('zovo.one', 266), ('smithery.ai', 217), ('a2awire.com', 212)]
+needs secret (package env isSecret or remote header isSecret) 21,362 (23.7%)
+lists a GitHub repo 54,957 (61.1%) distinct repos 41029 no repository field 34,941 (38.8%)
+
+GITHUB topic mcp-server repos 55,437
+created by month [('2024-11', 31), ('2024-12', 89), ('2025-01', 85), ('2025-02', 129), ('2025-03', 563), ('2025-04', 801), ('2025-05', 655), ('2025-06', 758), ('2025-07', 655), ('2025-08', 612), ('2025-09', 543), ('2025-10', 602), ('2025-11', 590), ('2025-12', 672), ('2026-01', 951), ('2026-02', 1716), ('2026-03', 3197), ('2026-04', 2893), ('2026-05', 3027), ('2026-06', 3137), ('2026-07', 3096), ('2026-08', 3317), ('2026-09', 4814), ('2026-10', 8217), ('2026-11', 9152), ('2026-12', 4652)] before Nov 2024 483
+stars total 3242103 median 0 0 stars 29,542 (53.3%) <=1 38,052 (68.6%) >=10 6,734 (12.1%) >=100 1,721 (3.1%) >=1000 343 (0.6%) top 1% share 86.2%
+no push in 30d 28,067 (50.6%)
+no push in 90d 14,493 (26.1%)
+no push in 180d 8,754 (15.8%)
+no push in 365d 3,006 (5.4%)
+older than 180d 20758 no push in 180d 8,754 (42.2%) abandoned within 7 days of creation 4,561 (22.0%)
+  stars 0-1: 7037 idle 180d 3,459 (49.2%)
+  stars 1-10: 8819 idle 180d 3,872 (43.9%)
+  stars 10-100: 3571 idle 180d 1,196 (33.5%)
+  stars 100-1000: 1045 idle 180d 210 (20.1%)
+  stars 1000-1000000000: 286 idle 180d 17 (5.9%)
+archived 884 (1.6%) forks 0
+language [('Python', '18,063 (32.6%)'), ('TypeScript', '12,828 (23.1%)'), ('JavaScript', '9,022 (16.3%)'), (None, '6,725 (12.1%)'), ('Go', '2,280 (4.1%)'), ('Rust', '2,153 (3.9%)'), ('C#', '802 (1.4%)'), ('HTML', '785 (1.4%)'), ('Shell', '446 (0.8%)'), ('Java', '432 (0.8%)'), ('Swift', '328 (0.6%)'), ('PHP', '274 (0.5%)')]
+licence [('MIT', '34,262 (61.8%)'), (None, '8,945 (16.1%)'), ('Apache-2.0', '5,309 (9.6%)'), ('NOASSERTION', '4,316 (7.8%)'), ('AGPL-3.0', '1,186 (2.1%)'), ('GPL-3.0', '674 (1.2%)'), ('CC-BY-4.0', '102 (0.2%)'), ('ISC', '90 (0.2%)')]
+licence missing at >=100 stars 76 (4.4%)
+top 20 [('n8n-io/n8n', 214050), ('google-gemini/gemini-cli', 109945), ('D4Vinci/Scrapling', 109305), ('koala73/worldmonitor', 94024), ('ruvnet/ruflo', 84258), ('upstash/context7', 66359), ('sansan0/TrendRadar', 64363), ('ChromeDevTools/chrome-devtools-mcp', 63565), ('DeusData/codebase-memory-mcp', 49976), ('reactive-resume/reactive-resume', 46590), ('bytedance/UI-TARS-desktop', 39595), ('mksglu/context-mode', 38800), ('DayuanJiang/next-ai-draw-io', 37536), ('github/github-mcp-server', 35255), ('oraios/serena', 32198), ('assafelovic/gpt-researcher', 31166), ('yikart/AiToEarn', 29289), ('xerj-org/xerj', 27133), ('pascalorg/editor', 26198), ('activepieces/activepieces', 26066)]
+
+OVERLAP topic repos listed in registry 15,974 (28.8%) | registry repos that carry the topic 15,974 (38.9%)
+topic repos >=100 stars listed in registry 517 (30.0%)
